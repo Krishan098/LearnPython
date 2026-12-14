@@ -1,0 +1,19 @@
+[project]
+name = "learnpython"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Krishan098", email = "krishanmittal018rocker@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "ruff>=0.17.6",
+]
+
+[project.scripts]
+learnpython = "learnpython:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
